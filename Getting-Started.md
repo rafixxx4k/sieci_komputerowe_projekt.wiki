@@ -19,7 +19,7 @@ cd game_python
 python main.py
 ```
 
-# Alternatywnie urzywając dockera
+# Alternatywnie używając dockera
 1. Ustaw morzliwość przekazywania obrazu dockerowi
 ```
 xhost +local:docker
